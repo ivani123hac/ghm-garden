@@ -1,4 +1,3 @@
 # ghm-garden
-Invented garden notes
 
-Signed edit by h.
+Text of the branch
