@@ -1,3 +1,3 @@
 # ghm-garden
 
-Text of the branch
+Resolved text
